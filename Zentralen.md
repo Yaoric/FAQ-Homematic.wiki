@@ -3,13 +3,20 @@
 * per LAN angebunden
 * 2 USB-Host-Ports (für bspw. Speicher- oder Zigbee-Sticks)
 * [RaspberryMatic](https://raspberrymatic.de/de/home/) installierbar
+* keine genaue maximale Anzahl von Geräten
 
 # AccessPoint
 * Artikelbezeichnung [HMIP-HAP](https://www.homematic-ip.com/produkte/detail/home-control-access-point.html)
 * per LAN angebunden
+* dient als Reichweitenverlängerer (Advanced Routing)
 * max. 80 Geräte, als Router 40
 
 # AccessPoint WLAN
 * Artikelbezeichnung [HmIP-WLAN-HAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wlan-access-point.html)
 * Anbindung per WLAN
 * max. 40 Geräte, als Router 20
+
+# Wired AccessPoint
+* Artikelbezeichnung [HmIPW-DRAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wired-access-point.html)
+* max. 80 Geräte, als Router 40
+
