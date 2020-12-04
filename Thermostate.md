@@ -14,6 +14,9 @@ Es gibt mehrere Thermostate
 * können ohne Basis betrieben werden, die Wochenprogramme können direkt eingestellt werden
 * eher weiß
 
+# FAQ
+
 > Benötigt man unbedingt einen **Fenstersensor**?
+
 Nein. Die Thermostate haben selber noch eine **Temperatursturz-Erkennung** und schließen dann.
 Nachteil ist, dass sie nach 30min wieder öffnen und die Erkennung etwas Zeit benötigt.
