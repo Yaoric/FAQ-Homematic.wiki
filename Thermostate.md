@@ -1,0 +1,2 @@
+Es gibt mehrere Thermostate
+
