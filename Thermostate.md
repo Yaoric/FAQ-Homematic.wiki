@@ -32,4 +32,5 @@ Nachteil ist, dass sie nach 30min wieder öffnen und die Erkennung etwas Zeit be
 > Wie bekomme ich während einer längeren Abwesenheit mit, dass Batterien erschöpft sind?
 
 **APP/CCU:** Es erfolgen Benachrichtigungen, wenn die **Spannung der Batterien niedrig** ist.
+
 **APP:** Zusätzlich gibt es die "**Heizungsausfallwarnung**", welche eine Push-Mitteilung sendet, wenn die Solltemperatur innerhalb eines Zeitraums von 24h nicht erreicht wurde oder keine Statusinfo des Geräts eintrifft. Diese muss aktiviert werden.
