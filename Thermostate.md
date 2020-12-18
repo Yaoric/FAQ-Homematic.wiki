@@ -28,3 +28,8 @@ Es gibt mehrere Heizkörper-Thermostate
 
 Nein. Die Thermostate haben selber noch eine **Temperatursturz-Erkennung** und schließen dann.
 Nachteil ist, dass sie nach 30min wieder öffnen und die Erkennung etwas Zeit benötigt.
+
+> Wie bekomme ich während einer längeren Abwesenheit mit, dass Batterien erschöpft sind?
+
+Es erfolgen Benachrichtigungen, wenn die **Spannung der Batterien niedrig** ist.
+Zusätzlich gibt es die "**Heizungsausfallwarnung**", welche eine Push-Mitteilung sendet, wenn die Solltemperatur innerhalb eines Zeitraums von 24h nicht erreicht wurde oder keine Statusinfo des Geräts eintrifft. Diese muss aktiviert werden.
