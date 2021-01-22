@@ -16,7 +16,7 @@ Es gibt mehrere Heizkörper-Thermostate
 * vorgestellt 2019
 * Tasten zur Bedienung
 * Display ist **nicht** beleuchtet
-* können ohne Basis betrieben werden, die Wochenprogramme können direkt eingestellt werden
+* können ohne Basis betrieben werden: "Push to pair"; die Wochenprogramme werden dann direkt eingestellt
 * eher **weiß**
 * baugleich auch bei Lidl unter der Marke Silvercrest erhältlich
 
