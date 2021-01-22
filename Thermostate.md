@@ -4,16 +4,18 @@ Es gibt mehrere Heizkörper-Thermostate
 * Artikelbezeichnung [HmIP-eTRV-2](https://www.homematic-ip.com/produkte/detail/heizkoerperthermostat.html)
 * vorgestellt 2015
 * Dreh-Drückrad
-* **Flüstermodus**
+* **Flüstermodus**, daher besser geeignet für Schlafräume
 * beleuchtetes Display
 * **Metall-Überwurfmutter**
 * _beiges_ Plastik
 * auch als Bausatz verfügbar
+* baugleich auch bei [wesmartify](https://www.wesmartify.de/marken/wesmartify) erhältlich
 
 # die "Neuen"
 * Artikelbezeichnung  [HmIP-eTRV-B](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-basic.html)
 * vorgestellt 2019
 * Tasten zur Bedienung
+* Display ist **nicht** beleuchtet
 * können ohne Basis betrieben werden, die Wochenprogramme können direkt eingestellt werden
 * eher **weiß**
 * baugleich auch bei Lidl unter der Marke Silvercrest erhältlich
