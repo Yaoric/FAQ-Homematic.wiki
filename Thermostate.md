@@ -1,6 +1,13 @@
-Es gibt mehrere Heizkörper-Thermostate
+Es gibt mehrere Heizkörper-Thermostate:
 
-# die "Alten"
+# Classic-Thermostat
+* spielt nur noch im Bestand eine Rolle, da es inkompatibel zu HmIP ist
+
+# Comfort-Thermostat, erste Version
+* Artikelbezeichnung HmIP-eTRV
+* wurde durch das HmIP-eTRV-2 ersetzt und ist nicht mehr erhältlich
+
+# Comfort-Thermostat, das "Alte"
 * Artikelbezeichnung [HmIP-eTRV-2](https://www.homematic-ip.com/produkte/detail/heizkoerperthermostat.html)
 * vorgestellt 2015
 * Dreh-Drückrad
@@ -11,7 +18,7 @@ Es gibt mehrere Heizkörper-Thermostate
 * auch als Bausatz verfügbar
 * baugleich auch bei [wesmartify](https://www.wesmartify.de/marken/wesmartify) erhältlich
 
-# die "Neueren"
+# Basic-Thermostat, das "Neuere"
 * Artikelbezeichnung  [HmIP-eTRV-B](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-basic.html)
 * vorgestellt 2019
 * Tasten zur Bedienung
