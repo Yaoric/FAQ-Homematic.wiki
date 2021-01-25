@@ -27,7 +27,7 @@ Es gibt mehrere Heizkörper-Thermostate:
 * eher **weiß**
 * baugleich auch bei Lidl unter der Marke Silvercrest erhältlich
 
-# der Kompakte
+# das Kompakte
 * Artikelbezeichnung [HmIP-eTRV-C](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-kompakt.html)
 * ohne Bedieneinheit
 
