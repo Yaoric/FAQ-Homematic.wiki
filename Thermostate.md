@@ -7,7 +7,7 @@ Es gibt mehrere Heizkörper-Thermostate:
 * Artikelbezeichnung HmIP-eTRV
 * wurde durch das HmIP-eTRV-2 ersetzt und ist nicht mehr erhältlich
 
-# Comfort-Thermostat, das "Alte"
+# HmIP-Thermostat, das "Alte"
 * Artikelbezeichnung [HmIP-eTRV-2](https://www.homematic-ip.com/produkte/detail/heizkoerperthermostat.html)
 * vorgestellt 2015
 * Dreh-Drückrad
