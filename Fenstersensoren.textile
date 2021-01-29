@@ -1,19 +1,18 @@
 h2. HmIP-SWDO
-* größte Variante
+* größte und älteste Variante
 * Abmessungen 102 x 15 x 20
 * Stromaufnahme 100mA
 * Batterielebensdauer *2a*
 * Versorgung 1x AAA
 
-h2. HmIP-SWDO-PL
+h2. "HmIP-SWDO-PL":https://www.homematic-ip.com/produkte/detail/homematic-ip-fenster-und-tuerkontakt-optisch-plus.html
 * Plus-Variante
 * Abmessungen 147 x 16 x 20
 * Stromaufnahme 30mA
 * Batterielebensdauer *4a*
 * Versorgung 1x AAA
 
-h2. HmIP-SWDO-I
-* für verdeckten Einbau geeignet
+h2. "HmIP-SWDO-I":https://www.homematic-ip.com/produkte/detail/fenster-und-tuerkontakt-verdeckter-einbau.html* für verdeckten Einbau geeignet
 * Abmessungen 166,5 x 12,5 x 19
 * Stromaufnahme 50mA
 * Batterielebensdauer *4a*
