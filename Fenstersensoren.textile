@@ -10,7 +10,7 @@ h2. "HmIP-SWDO-PL":https://www.homematic-ip.com/produkte/detail/homematic-ip-fen
 * Abmessungen 147 x 16 x 20
 * Stromaufnahme 30mA
 * Batterielebensdauer *4a*
-* Versorgung 1x AAA
+* Versorgung 2x AAA
 
 h2. "HmIP-SWDO-I":https://www.homematic-ip.com/produkte/detail/fenster-und-tuerkontakt-verdeckter-einbau.html
 * für verdeckten Einbau geeignet
