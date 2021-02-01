@@ -14,7 +14,8 @@
 # AccessPoint WLAN
 * Artikelbezeichnung [HmIP-WLAN-HAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wlan-access-point.html)
 * Anbindung per WLAN
-* max. 40 Geräte, als Router 20
+* kann aktuell (Feb 21) noch *kein* Advanced Routing
+* max. 40 Geräte (zukünftig als Router 20)
 
 # Wired AccessPoint
 * Artikelbezeichnung [HmIPW-DRAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wired-access-point.html)
