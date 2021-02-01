@@ -1,5 +1,5 @@
 # CCU3
-* Artikelbezeichnung [HmIP-CCU3](https://www.homemahttps://www.homematic-ip.com/produkte/detail/smart-home-zentrale-ccu3.htmltic-ip.com/produkte/detail/smart-home-zentrale-ccu3.html)
+* Artikelbezeichnung [HmIP-CCU3](https://www.homematic-ip.com/produkte/detail/smart-home-zentrale-ccu3.htmltic-ip.com/produkte/detail/smart-home-zentrale-ccu3.html)
 * per LAN angebunden
 * 2 USB-Host-Ports (für bspw. Speicher- oder Zigbee-Sticks)
 * [RaspberryMatic](https://raspberrymatic.de/de/home/) installierbar
