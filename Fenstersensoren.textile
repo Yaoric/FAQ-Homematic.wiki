@@ -1,6 +1,8 @@
 h2. HmIP-SWDO
 * größte und älteste Variante
 * Abmessungen 102 x 15 x 20
+* geringer Temperaturbereich: 5 - 35°C
+* größte Reichweite: 300m
 * Stromaufnahme 100mA
 * Batterielebensdauer *2a*
 * Versorgung 1x AAA
@@ -8,6 +10,8 @@ h2. HmIP-SWDO
 h2. "HmIP-SWDO-PL":https://www.homematic-ip.com/produkte/detail/homematic-ip-fenster-und-tuerkontakt-optisch-plus.html
 * Plus-Variante
 * Abmessungen 147 x 16 x 20
+* sehr großer Temperaturbereich: -20 - 55°C
+* Reichweite: 220m
 * Stromaufnahme 30mA
 * Batterielebensdauer *4a*
 * Versorgung 2x AAA
@@ -15,6 +19,14 @@ h2. "HmIP-SWDO-PL":https://www.homematic-ip.com/produkte/detail/homematic-ip-fen
 h2. "HmIP-SWDO-I":https://www.homematic-ip.com/produkte/detail/fenster-und-tuerkontakt-verdeckter-einbau.html
 * für verdeckten Einbau geeignet
 * Abmessungen 166,5 x 12,5 x 19
+* Reichweite: 230m
 * Stromaufnahme 50mA
+* Batterielebensdauer *4a*
+* Versorgung 2x AAA
+
+h2. "HmIP-SWDM":https://www.homematic-ip.com/produkte/detail/homematic-ip-fenster-und-tuerkontakt-mit-magnet.html
+* Abmessungen 102 x 18 x 25
+* großer Temperaturbereich: -10 - 50°C
+* Reichweite: 200m
 * Batterielebensdauer *4a*
 * Versorgung 2x AAA
