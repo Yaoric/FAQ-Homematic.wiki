@@ -1,5 +1,5 @@
 h2. HmIP-SWDO
-* größte und älteste Variante
+* größte und älteste Variante der optischen Sensoren
 * Abmessungen 102 x 15 x 20
 * geringer Temperaturbereich: 5 - 35°C
 * größte Reichweite: 300m
