@@ -1,4 +1,4 @@
-h2. HmIP-SWDO
+h2. "HmIP-SWDO":https://www.homematic-ip.com/produkte/detail/fenster-kontakt.html
 * größte und älteste Variante der optischen Sensoren
 * Abmessungen 102 x 15 x 20
 * geringer Temperaturbereich: 5 - 35°C
