@@ -3,18 +3,18 @@ Es gibt mehrere Heizkörper-Thermostate:
 # Classic-Thermostat
 * spielt nur noch im Bestand eine Rolle, da es inkompatibel zu HmIP ist
 
-# Comfort-Thermostat, erste Version
+# Standard-Thermostat, erste Version
 * Artikelbezeichnung HmIP-eTRV
 * wurde durch das HmIP-eTRV-2 ersetzt und ist nicht mehr erhältlich
 
-# HmIP-Thermostat, das "Alte"
+# Standard-Thermostat, aktuelle Version
 * Artikelbezeichnung [HmIP-eTRV-2](https://www.homematic-ip.com/produkte/detail/heizkoerperthermostat.html)
 * vorgestellt 2015
 * Dreh-Drückrad
 * **Flüstermodus**, daher besser geeignet für Schlafräume
 * beleuchtetes Display
 * **Metall-Überwurfmutter**
-* _beiges_ Plastik
+* zwei Farbvarianten: _beiges_ Plastik (vermutlich ältere Version) und weiß (ähnlich dem Basic-Thermostat)
 * auch als Bausatz verfügbar
 * baugleich auch bei [wesmartify](https://www.wesmartify.de/marken/wesmartify) erhältlich
 
@@ -25,7 +25,7 @@ Es gibt mehrere Heizkörper-Thermostate:
 * Display ist **nicht** beleuchtet
 * können ohne Basis betrieben werden: "Push to pair"; die Wochenprogramme werden dann direkt eingestellt
 * eher **weiß**
-* baugleich auch bei Lidl unter der Marke Silvercrest erhältlich
+* baugleich (Display weicht ab) auch bei Lidl unter der Marke Silvercrest erhältlich
 
 # das Kompakte
 * Artikelbezeichnung [HmIP-eTRV-C](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-kompakt.html)
