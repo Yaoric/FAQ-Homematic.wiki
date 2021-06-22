@@ -3,13 +3,17 @@ Es gibt mehrere Heizkörper-Thermostate:
 # Classic-Thermostat
 * spielt nur noch im Bestand eine Rolle, da es inkompatibel zu HmIP ist
 
+# EVO-Thermostat
+* vorgestellt 2021 (Verfügbar ab Herbst 2021)
+* Bedienung durch Drehen des Thermostatkopfes
+
 # Standard-Thermostat, erste Version
 * Artikelbezeichnung HmIP-eTRV
 * wurde durch das HmIP-eTRV-2 ersetzt und ist nicht mehr erhältlich
 
 # Standard-Thermostat, aktuelle Version
 * Artikelbezeichnung [HmIP-eTRV-2](https://www.homematic-ip.com/produkte/detail/heizkoerperthermostat.html)
-* vorgestellt 2015
+* vorgestellt 2017 (HmIP-eTRV 2015)
 * Dreh-Drückrad
 * **Flüstermodus**, daher besser geeignet für Schlafräume
 * beleuchtetes Display
@@ -18,7 +22,7 @@ Es gibt mehrere Heizkörper-Thermostate:
 * auch als Bausatz verfügbar
 * baugleich auch bei [wesmartify](https://www.wesmartify.de/marken/wesmartify) erhältlich
 
-# Basic-Thermostat, das "Neuere"
+# Basic-Thermostat
 * Artikelbezeichnung  [HmIP-eTRV-B](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-basic.html)
 * vorgestellt 2019
 * Tasten zur Bedienung
@@ -29,6 +33,7 @@ Es gibt mehrere Heizkörper-Thermostate:
 
 # das Kompakte
 * Artikelbezeichnung [HmIP-eTRV-C](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-kompakt.html)
+* vorgestellt 2019
 * ohne Bedieneinheit
 
 # FAQ
