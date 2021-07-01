@@ -1,1 +1,1 @@
-_(es darf gern auf diese Seite verlinkt werden)_
+_(diese Seite darf gern verlinkt und editiert werden)_
