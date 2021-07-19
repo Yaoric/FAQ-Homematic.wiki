@@ -8,13 +8,13 @@
 # AccessPoint
 * Artikelbezeichnung [HMIP-HAP](https://www.homematic-ip.com/produkte/detail/home-control-access-point.html)
 * per LAN angebunden
-* dient als Reichweitenverlängerer (Advanced Routing)
+* dient als Reichweitenverlängerer ([Advanced Routing](https://www.homematic-ip.com/advanced-routing.html))
 * max. 80 Geräte, als Router 40
 
 # AccessPoint WLAN
 * Artikelbezeichnung [HmIP-WLAN-HAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wlan-access-point.html)
 * Anbindung per WLAN
-* kann aktuell _(Feb 21)_ noch *kein* Advanced Routing
+* kann aktuell _(Jul 21)_ noch *kein* [Advanced Routing](https://www.homematic-ip.com/advanced-routing.html)
 * max. 40 Geräte (zukünftig als Router 20)
 
 # Wired AccessPoint
