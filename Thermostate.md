@@ -32,9 +32,10 @@ Es gibt mehrere Heizkörper-Thermostate:
 * baugleich (Display weicht ab) auch bei Lidl unter der Marke Silvercrest erhältlich
 
 # das Kompakte
-* Artikelbezeichnung [HmIP-eTRV-C](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-kompakt.html)
-* vorgestellt 2019
+* Artikelbezeichnung [HmIP-eTRV-C-2](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-kompakt.html)
+* vorgestellt 2019, Upgrade zur Version 2 2021
 * ohne Bedieneinheit
+* die Version 2 hat eine verlängerte Batterielaufzeit von 5 Jahren (Version 1 ~3 Jahre)
 
 # FAQ
 
