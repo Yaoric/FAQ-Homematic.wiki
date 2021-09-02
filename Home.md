@@ -5,3 +5,4 @@ FAQ für [Homematic-Geräte](https://www.homematic-ip.com/produkte/alle-produkte
 * [Fenstersensoren](Fenstersensoren)
 * [Rauchmelder](Rauchmelder)
 
+
