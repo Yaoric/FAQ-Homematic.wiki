@@ -5,7 +5,7 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 * ließ sich offline mit **Eingabe von Key+SGTIN** problemlos an der RaspberryMatic (CCU) anlernen
 * bedient sich wie alle anderen HmIP-Geräte auch
 * meldet sich als HmIP-Gerät "HmIP-PDT" (und nicht wie aufgedruckt als "PDT 24001-XX")
-[[/images/Moehlenhoff_PDT_24001-XX.jpg|PDT 24001-XX]]
+[[/images/Moehlenhoff_PDT_24001-XX.jpg|width=600px]]
 
 # 6-fach-Taster
 * ähnlich wie bei der Dimmsteckdose
@@ -13,20 +13,20 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 # 2-fach-Taster
 * kein Branding (Danke an @Flow4IT)
 * meldet sich als "HmIP-WRC2"
-[[/images/Moehlenhoff_HmIP-WRC2.jpg]]
+[[/images/Moehlenhoff_HmIP-WRC2.jpg|width=600px]]
 
 # UP-Dimmaktor
 
 # 8-Kanal-Fernbedienung
 * gibt mehrere Varianten, mit und ohne Branding (Danke an @Rübe und @DT80LC2)
 * meldet sich als "HmIP-RC8"
-[[/images/Moehlenhoff_HmIP-RC8.webp]]
+[[/images/Moehlenhoff_HmIP-RC8.webp|width=600px]]
 
 # Dimmaktor für Markenschalter
 
 # Schaltsteckdose
 * aufgedrucktes Branding
 * meldet sich als "HmIP-PS" (Danke an @Flow4IT)
-[[/images/Moehlenhoff_HmIP_PS.jpg]]
+[[/images/Moehlenhoff_HmIP_PS.jpg|width=600px]]
 
 # Schalt-Mess-Steckdose
