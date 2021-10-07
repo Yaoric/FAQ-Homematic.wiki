@@ -11,15 +11,22 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 * ähnlich wie bei der Dimmsteckdose
 
 # 2-fach-Taster
+* kein Branding (Danke an @Flow4IT)
+* meldet sich als "HmIP-WRC2"
+[[/images/Moehlenhoff_HmIP-WRC2.jpg]]
 
 # UP-Dimmaktor
 
 # 8-Kanal-Fernbedienung
-* kein Branding
+* gibt mehrere Varianten, mit und ohne Branding (Danke an @Rübe und @DT80LC2)
 * meldet sich als "HmIP-RC8"
+[[/images/Moehlenhoff_HmIP-RC8.webp]]
 
 # Dimmaktor für Markenschalter
 
 # Schaltsteckdose
+* aufgedrucktes Branding
+* meldet sich als "HmIP-PS" (Danke an @Flow4IT)
+[[/images/Moehlenhoff_HmIP_PS.jpg]]
 
 # Schalt-Mess-Steckdose
