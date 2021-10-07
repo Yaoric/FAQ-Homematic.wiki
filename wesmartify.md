@@ -5,7 +5,7 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 * ließ sich offline mit **Eingabe von Key+SGTIN** problemlos an der RaspberryMatic (CCU) anlernen
 * bedient sich wie alle anderen HmIP-Geräte auch
 * meldet sich als HmIP-Gerät "HmIP-PDT" (und nicht wie aufgedruckt als "PDT 24001-XX")
-![PDT 24001-XX](/images/Moehlenhoff_PDT_24001-XX.jpg)
+[[/images/Moehlenhoff_PDT_24001-XX.jpg|PDT 24001-XX]]
 
 # 6-fach-Taster
 * ähnlich wie bei der Dimmsteckdose
