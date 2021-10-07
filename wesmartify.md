@@ -1,4 +1,4 @@
-Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sein. Vor allem was das Branding anbelangt, gibt es unterschiedliche Lieferungen (einmal ohne, einmal als Aufkleber).
+Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sein. Vor allem was das Branding anbelangt, gibt es unterschiedliche Lieferungen (einmal ohne, einmal aufgedruckt oder auch als Aufkleber).
 
 # Dimmsteckdose "PDT 24001-XX"
 * **kein** Logo aufgedruckt (weder "Homematic IP" noch "wesmartify")
