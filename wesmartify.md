@@ -15,6 +15,8 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 # UP-Dimmaktor
 
 # 8-Kanal-Fernbedienung
+* kein Branding
+* meldet sich als "HmIP-RC8"
 
 # Dimmaktor für Markenschalter
 
