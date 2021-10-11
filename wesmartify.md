@@ -29,4 +29,23 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 * meldet sich als "HmIP-PS" (Danke an @Flow4IT)  
 [[/images/Moehlenhoff_HmIP_PS.jpg|width=600px]]
 
-# Schalt-Mess-Steckdose
+# Schalt-Mess-Steckdose "PSM 21001-XX"
+* kein Branding
+* meldet sicht als "HmIP-PSM" (Danke an @TI_)
+* Bilder wie beim Dimmer
+
+# Präsenzmelder
+
+# Temperatur- und Luftfeuchtigkeitssensor
+
+# Fensterkontakt für Rahmenintegration
+
+# Fenstergriffsensor
+
+# Schlüsselbundfernbedienung
+
+# Bewegungsmelder außen
+
+# Bewegungsmelder innen
+
+# Alarmsirene innen
