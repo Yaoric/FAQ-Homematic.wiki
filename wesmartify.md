@@ -20,6 +20,8 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 
 # UP-Dimmaktor
 
+* lässt sich in der RaspberryMatic der CCU3 problemlos anlernen wie der herkömmliche HMIP FDT auch. Wird auch entsprechend in der Übersicht der Geräte gelistet. 
+
 # 8-Kanal-Fernbedienung
 * gibt **mehrere Varianten**, mit und ohne Branding (Danke an @Rübe und @DT80LC2)
 * meldet sich als "HmIP-RC8"  
