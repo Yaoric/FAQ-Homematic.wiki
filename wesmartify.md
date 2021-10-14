@@ -47,17 +47,19 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 
 # Fenstergriffsensor
 * Kein Branding
-* Meldet sich als HmIP-SRH (Raspberrymatic 3.59.6.20211009)
+* Meldet sich als "HmIP-SRH" (Raspberrymatic 3.59.6.20211009)
 * FW Version 1.0.1 (Verfügbar: 1.2.0)
 
 # Schlüsselbundfernbedienung
 * Kein Branding
-* Meldet sich als HmIP-KRCH (Raspberrymatic 3.59.6.20211009)
+* Meldet sich als "HmIP-KRCH" (Raspberrymatic 3.59.6.20211009)
 * FW Version 1.4.1 (Verfügbar: 1.10.0)
 
 
 # Bewegungsmelder außen
 
 # Bewegungsmelder innen
+* Meldet sich als "HmIP SMI" (Danke an @Chris_tianH)
+* Update auf 1.4.8 (mit der RaspberryMatic) erfolgreich
 
 # Alarmsirene innen
