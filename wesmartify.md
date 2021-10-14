@@ -47,8 +47,8 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 
 # Fenstergriffsensor
 * Kein Branding
-* Meldet sich als "HmIP-SRH" (Raspberrymatic 3.59.6.20211009)
-* FW Version 1.0.1 (Verfügbar: 1.2.0)
+* Meldet sich als "HmIP-SRH" (Danke @Loopo)
+* FW Version 1.0.1, Update auf 1.2.10 war **erfolgreich**
 
 # Schlüsselbundfernbedienung
 * Kein Branding
