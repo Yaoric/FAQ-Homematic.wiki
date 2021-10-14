@@ -59,7 +59,7 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 # Bewegungsmelder außen
 
 # Bewegungsmelder innen
-* Meldet sich als "HmIP SMI" (Danke an @Chris_tianH)
+* Meldet sich als "HmIP-SMI" (Danke an @Chris_tianH)
 * Update auf 1.4.8 (mit der RaspberryMatic) erfolgreich
 
 # Alarmsirene innen
