@@ -57,7 +57,7 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 # Schlüsselbundfernbedienung
 * Kein Branding
 * Meldet sich als "HmIP-KRCH" (Raspberrymatic 3.59.6.20211009)
-* FW Version 1.4.1 (Verfügbar: 1.10.0)
+* FW Version 1.4.1, Update auf 1.10.0 war erfolgreich
 
 # Bewegungsmelder außen
 
