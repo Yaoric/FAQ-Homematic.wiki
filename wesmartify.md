@@ -45,6 +45,10 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 
 # Fensterkontakt für Rahmenintegration
 
+# Fenster-/Türkontakt optisch
+* Kein Branding
+* Meldet sich als "HmIP-SWDO"
+
 # Fenstergriffsensor
 * Kein Branding
 * Meldet sich als "HmIP-SRH" (Danke @Loopo)
