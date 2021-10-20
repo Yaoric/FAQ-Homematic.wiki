@@ -1,3 +1,5 @@
+Auf der [Vergleichsliste von eq3](https://www.eq-3.de/downloads/download/uebersichten_listen/Vergleich_Access-Points-Zentrale.pdf) findet man eine schöne Übersicht.
+
 # CCU3
 * Artikelbezeichnung [HmIP-CCU3](https://www.homematic-ip.com/produkte/detail/smart-home-zentrale-ccu3.htmltic-ip.com/produkte/detail/smart-home-zentrale-ccu3.html)
 * per LAN angebunden
@@ -20,5 +22,5 @@
 # Wired AccessPoint
 * Artikelbezeichnung [HmIPW-DRAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wired-access-point.html)
 * für Wired-Geräte, in Verbindung mit einem HmIP-HAP oder einer CCU auch für HmIP-RF-Geräte (Funk)
-* max. 80 Geräte, als Router 40
+* max. 128 Geräte
 
