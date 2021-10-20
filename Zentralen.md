@@ -19,5 +19,6 @@
 
 # Wired AccessPoint
 * Artikelbezeichnung [HmIPW-DRAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wired-access-point.html)
+* für Wired-Geräte, in Verbindung mit einem HmIP-HAP oder einer CCU auch für HmIP-RF-Geräte (Funk)
 * max. 80 Geräte, als Router 40
 
