@@ -28,7 +28,8 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 [[/images/Moehlenhoff_HmIP-RC8.jpg|width=600px]]
 
 # Dimmaktor für Markenschalter
-*
+* 
+* "HmIP-BDT"   
 [[/images/Moehlenhoff_BDT_24001.jpg|width=600px]]
 
 # Schaltsteckdose
