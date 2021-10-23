@@ -45,7 +45,7 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 # Präsenzmelder
 * mit Branding
 * Meldet sich als "HmIP-SPI" (Danke @Loopo)
-* FW Version 1.2.4
+* FW Version 1.2.4   
 [[/images/Moehlenhoff_SPI.jpg|width=600px]]
 
 # Temperatur- und Luftfeuchtigkeitssensor
