@@ -38,9 +38,10 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 [[/images/Moehlenhoff_HmIP_PS.jpg|width=600px]]
 
 # Schalt-Mess-Steckdose "PSM 21001-XX"
-* kein Branding
+* kein Branding / Branding, leicht rückstandslos entfernbar
 * meldet sicht als "HmIP-PSM" (Danke an @TI_)
 * Bilder wie beim Dimmer
+* FW Version 2.6.2
 
 # Präsenzmelder
 * mit Branding
