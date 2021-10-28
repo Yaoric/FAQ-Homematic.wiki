@@ -51,7 +51,7 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 
 # Temperatur- und Luftfeuchtigkeitssensor "STH 61001-XX"
 * Branding auf dem Rahmen (Danke @seluce)
-* Meldet sich als "HmIP-STH" ?
+* Meldet sich als "HmIP-STH" ?   
 [[/images/Moehlenhoff_STH_61001-XX.jpg|width=600px]]
 
 # Fensterkontakt für Rahmenintegration
