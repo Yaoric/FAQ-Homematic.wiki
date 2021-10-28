@@ -49,7 +49,10 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 * FW Version 1.2.4, Update problemlos    
 [[/images/Moehlenhoff_SPI.jpg|width=600px]]
 
-# Temperatur- und Luftfeuchtigkeitssensor
+# Temperatur- und Luftfeuchtigkeitssensor "STH 61001-XX"
+* Branding auf dem Rahmen (Danke @seluce)
+*   
+[[/images/Moehlenhoff_STH_61001-XX.jpg|width=600px]]
 
 # Fensterkontakt für Rahmenintegration
 
@@ -57,7 +60,7 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 * Kein Branding
 * Meldet sich als "HmIP-SWDO"
 
-# Fenstergriffsensor
+# Fenstergriffsensor "SRH 63001-XX"
 * Kein Branding
 * Meldet sich als "HmIP-SRH" (Danke @Loopo)
 * FW Version 1.0.1, Update auf 1.2.10 war **erfolgreich**
