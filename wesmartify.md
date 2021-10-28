@@ -62,8 +62,9 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 
 # Fenstergriffsensor "SRH 63001-XX"
 * Kein Branding
-* Meldet sich als "HmIP-SRH" (Danke @Loopo)
-* FW Version 1.0.1, Update auf 1.2.10 war **erfolgreich**
+* Meldet sich als "HmIP-SRH" (Danke @Loopo und @seluce)
+* FW Version 1.0.1, Update auf 1.2.10 war **erfolgreich**   
+[[/images/Moehlenhoff_SRH_61001-XX.jpg|width=600px]]
 
 # Schlüsselbundfernbedienung
 * Kein Branding
