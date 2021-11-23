@@ -1,13 +1,21 @@
 Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sein. Vor allem was das Branding anbelangt, gibt es unterschiedliche Lieferungen (einmal ohne, einmal aufgedruckt oder auch als Aufkleber).
 
-# Dimmsteckdose "PDT 24001-XX"
+# passende Rahmenserien
+Die Geräte haben eine weiße Farbe, die wesentlich heller ist, als die der Homematic IP-Geräte. Folgenden Schalterserien werden als passend empfunden:
+* **Berker** S1 Polarweiß Matt
+* **Gira** E2 / System 55 in reinweiß
+
+
+# Geräte
+
+## Dimmsteckdose "PDT 24001-XX"
 * **kein** Logo aufgedruckt (weder "Homematic IP" noch "wesmartify")
 * ließ sich offline mit **Eingabe von Key+SGTIN** problemlos an der RaspberryMatic (CCU) anlernen
 * bedient sich wie alle anderen HmIP-Geräte auch
 * meldet sich als HmIP-Gerät "HmIP-PDT" (und nicht wie aufgedruckt als "PDT 24001-XX")  
 [[/images/Moehlenhoff_PDT_24001-XX.jpg|width=600px]]
 
-# 6-fach-Taster
+## 6-fach-Taster
 * ähnlich wie bei der Dimmsteckdose
 
 # 2-fach-Taster
