@@ -20,7 +20,8 @@ Die Geräte haben eine weiße Farbe, die wesentlich heller ist, als die der Home
 * ließ sich problemlos an der RaspberryMatic anlernen (v.3.61.5.20211113)
 * bedient sich wie alle anderen HmIP-Geräte
 * meldet sich als HmIP-Gerät "HmIP-WRC6"
-
+<img src="https://abload.de/img/photo_2021-11-23_16-4n8jl7.jpg" width="500" height="300">
+<img src="https://abload.de/img/photo_2021-11-23_16-40okk8.jpg" width="600" height="300">
 
 # 2-fach-Taster
 * lässt sich nicht in der CCU/RaspberryMatic updaten (1.4.2 -> 1.10.0)
