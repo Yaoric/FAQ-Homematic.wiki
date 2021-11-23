@@ -16,7 +16,11 @@ Die Geräte haben eine weiße Farbe, die wesentlich heller ist, als die der Home
 [[/images/Moehlenhoff_PDT_24001-XX.jpg|width=600px]]
 
 ## 6-fach-Taster
-* ähnlich wie bei der Dimmsteckdose
+* Logo "wesmartify" auf dem Rahmen aufgeklebt
+* ließ sich problemlos an der RaspberryMatic anlernen (v.3.61.5.20211113)
+* bedient sich wie alle anderen HmIP-Geräte
+* meldet sich als HmIP-Gerät "HmIP-WRC6"
+
 
 # 2-fach-Taster
 * lässt sich nicht in der CCU/RaspberryMatic updaten (1.4.2 -> 1.10.0)
