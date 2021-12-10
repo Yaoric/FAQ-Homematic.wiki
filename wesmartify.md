@@ -29,7 +29,8 @@ Die Geräte haben eine weiße Farbe, die wesentlich heller ist, als die der Home
   * [RedMatic-Issue 761](https://github.com/jens-maus/RaspberryMatic/issues/761)
   * [HM-Forum: WRC2 1.10.0 Firmware wird nicht erkannt](https://homematic-forum.de/forum/viewtopic.php?f=65&t=58953)  
 * **kein** Branding (Danke an @Flow4IT)
-* meldet sich als "HmIP-WRC2"  
+* meldet sich als "HMIP-WRC2"
+** Benamungs-Inkonsistenz "großes 'M'" kommt von Homematic IP und gilt auch für den Original WRC2
 [[/images/Moehlenhoff_HmIP-WRC2.jpg|width=600px]]
 
 # UP-Dimmaktor
