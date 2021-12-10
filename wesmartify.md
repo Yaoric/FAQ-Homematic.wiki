@@ -4,6 +4,7 @@ Die Auflistung basiert auf den Erfahrungen und müssen aktuell nicht mehr so sei
 Die Geräte haben eine weiße Farbe, die wesentlich heller ist, als die der Homematic IP-Geräte. Folgenden Schalterserien werden als passend empfunden:
 * **Berker** S1 Polarweiß Matt
 * **Gira** E2 / System 55 in reinweiß
+* **Merten** M-Smart Aktivweiß (Achtung, hier *nicht* Polarweiß, das eher der Homematic IP Farbe entspricht)
 
 
 # Geräte
