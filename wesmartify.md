@@ -82,11 +82,19 @@ Die Geräte haben eine weiße Farbe, die wesentlich heller ist, als die der Home
 [[/images/Moehlenhoff_SRH_61001-XX.jpg|width=600px]]
 
 # Schlüsselbundfernbedienung
-* Kein Branding
-* Meldet sich als "HmIP-KRCH" (Raspberrymatic 3.59.6.20211009)
-* FW Version 1.4.1, Update auf 1.10.0 war erfolgreich
+gibt wohl 2 Versionen
+* HmIP-KRCH
+> * Kein Branding
+> * Meldet sich als "HmIP-KRCH" (Raspberrymatic 3.59.6.20211009)
+> * FW Version 1.4.1, Update auf 1.10.0 war erfolgreich
+* HmIP-KRCA
+> * Branding auf der Fernbedienung (kann man nicht entfernen)
+> * Meldet sich als "HmIP-KRCA" (CCU3 3.61.7)
+> * Firmware update auf 1.10.0 läuft gerade noch
 
 # Bewegungsmelder außen
+* Meldet sich als "HmIP-SMO" an CCU3
+* Firmwareupdate auf 1.2.8 läuft noch
 
 # Bewegungsmelder innen
 * Meldet sich als "HmIP-SMI" (Danke an @Chris_tianH)
