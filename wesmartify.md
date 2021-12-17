@@ -93,6 +93,7 @@ gibt wohl 2 Versionen
 > * Firmware update auf 1.10.0 läuft gerade noch
 
 # Bewegungsmelder außen
+* Branding vorhanden
 * Meldet sich als "HmIP-SMO" an CCU3
 * Firmwareupdate auf 1.2.8 läuft noch
 
