@@ -90,12 +90,12 @@ gibt wohl 2 Versionen
 * HmIP-KRCA
 > * Branding auf der Fernbedienung (kann man nicht entfernen)
 > * Meldet sich als "HmIP-KRCA" (CCU3 3.61.7)
-> * Firmware update auf 1.10.0 läuft gerade noch
+> * Firmware update auf 1.10.0 funktioniert
 
 # Bewegungsmelder außen
 * Branding vorhanden
 * Meldet sich als "HmIP-SMO" an CCU3
-* Firmwareupdate auf 1.2.8 läuft noch
+* Firmwareupdate auf 1.2.8 funktioniert
 
 # Bewegungsmelder innen
 * Meldet sich als "HmIP-SMI" (Danke an @Chris_tianH)
