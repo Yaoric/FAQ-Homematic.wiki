@@ -98,7 +98,7 @@ gibt wohl 2 Versionen
 * Firmwareupdate auf 1.2.8 funktioniert
 
 # Bewegungsmelder innen
-* Meldet sich als "HmIP-SMI" (Danke an @Chris_tianH)
+* Meldet sich als "HmIP-SMI"
 * Update auf 1.4.8 (mit der RaspberryMatic) erfolgreich
 
 # Alarmsirene innen
