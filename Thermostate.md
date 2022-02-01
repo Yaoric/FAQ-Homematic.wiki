@@ -1,11 +1,12 @@
-Es gibt mehrere Heizkörper-Thermostate:
+Es gibt mehrere Heizkörper-Thermostate ([ELV-Vergleichstabelle](https://files2.elv.com/public/15/1551/155105/Internet/vergleich_hmip_heizkoerperthermostate_evo.pdf)):
 
 # Classic-Thermostat
 * spielt nur noch im Bestand eine Rolle, da es inkompatibel zu HmIP ist
 
 # EVO-Thermostat
-* vorgestellt 2021 (Verfügbar ab Herbst 2021)
+* vorgestellt 2021
 * Bedienung durch Drehen des Thermostatkopfes
+* kein **Flüstermodus**, soll aber besonders leise arbeiten
 
 # Standard-Thermostat, erste Version
 * Artikelbezeichnung HmIP-eTRV
@@ -36,6 +37,7 @@ Es gibt mehrere Heizkörper-Thermostate:
 * vorgestellt 2019, Upgrade zur Version 2 2021
 * ohne Bedieneinheit
 * die Version 2 hat eine verlängerte Batterielaufzeit von 5 Jahren (Version 1 ~3 Jahre)
+* **Flüstermodus**, daher besser geeignet für Schlafräume
 
 # FAQ
 
