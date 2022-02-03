@@ -11,6 +11,7 @@ Bei eq3 gibt es auch eine [schöne Übersicht](https://www.eq-3.de/downloads/dow
 * Artikelbezeichnung [HMIP-HAP](https://www.homematic-ip.com/produkte/detail/home-control-access-point.html)
 * per LAN angebunden
 * dient als Reichweitenverlängerer ([Advanced Routing](https://www.homematic-ip.com/advanced-routing.html))
+  * bei mehreren APs im Netz nutzen Geräte den am Besten erreichbaren _(ab Jan 22)_
 * max. 80 Geräte, als Router 40
 * Geräte-LED lässt sich dimmen
 
