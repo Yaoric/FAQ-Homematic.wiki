@@ -102,3 +102,5 @@ gibt wohl 2 Versionen
 * Update auf 1.4.8 (mit der RaspberryMatic) erfolgreich
 
 # Alarmsirene innen
+* Meldet sich als "HmIP-ASIR"
+* Update auf 1.4.2 (mit CCU3) erfolgreich
