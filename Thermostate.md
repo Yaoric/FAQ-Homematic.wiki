@@ -1,18 +1,19 @@
+# Heizkörperthermostate
 Es gibt mehrere Heizkörper-Thermostate ([ELV-Vergleichstabelle](https://files2.elv.com/public/15/1551/155105/Internet/vergleich_hmip_heizkoerperthermostate_evo.pdf)):
 
-# Classic-Thermostat
+## Classic-Thermostat
 * spielt nur noch im Bestand eine Rolle, da es inkompatibel zu HmIP ist
 
-# EVO-Thermostat
+## EVO-Thermostat
 * vorgestellt 2021
 * Bedienung durch Drehen des Thermostatkopfes
 * kein **Flüstermodus**, soll aber besonders leise arbeiten
 
-# Standard-Thermostat, erste Version
+## Standard-Thermostat, erste Version
 * Artikelbezeichnung HmIP-eTRV
 * wurde durch das HmIP-eTRV-2 ersetzt und ist nicht mehr erhältlich
 
-# Standard-Thermostat, aktuelle Version
+## Standard-Thermostat, aktuelle Version
 * Artikelbezeichnung [HmIP-eTRV-2](https://www.homematic-ip.com/produkte/detail/heizkoerperthermostat.html)
 * vorgestellt 2017 (HmIP-eTRV 2015)
 * Dreh-Drückrad
@@ -23,21 +24,47 @@ Es gibt mehrere Heizkörper-Thermostate ([ELV-Vergleichstabelle](https://files2.
 * auch als Bausatz verfügbar
 * baugleich auch bei [wesmartify](https://www.wesmartify.de/marken/wesmartify) erhältlich
 
-# Basic-Thermostat
+## Basic-Thermostat
 * Artikelbezeichnung  [HmIP-eTRV-B](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-basic.html)
 * vorgestellt 2019
 * Tasten zur Bedienung
-* Display ist **nicht** beleuchtet
+* Display ist **nicht beleuchtet**
 * können ohne Basis betrieben werden: "Push to pair"; die Wochenprogramme werden dann direkt eingestellt
-* eher **weiß**
 * baugleich (Display weicht ab) auch bei Lidl unter der Marke Silvercrest erhältlich
 
-# das Kompakte
+## das Kompakte
 * Artikelbezeichnung [HmIP-eTRV-C-2](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-kompakt.html)
 * vorgestellt 2019, Upgrade zur Version 2 2021
 * ohne Bedieneinheit
 * die Version 2 hat eine verlängerte Batterielaufzeit von 5 Jahren (Version 1 ~3 Jahre)
 * **Flüstermodus**, daher besser geeignet für Schlafräume
+
+# Wandthermostate
+
+## Das Basic-Thermostat
+* Bezeichnung HmIP-WTH-B
+* Tasten zur Bedienung
+* Display ist **nicht beleuchtet**
+* **kein 55'er Format** und damit nicht in Schalterserien integrierbar
+* können ohne Basis betrieben werden: "Push to pair"; die Wochenprogramme werden dann direkt eingestellt
+* nicht kompatibel mit dem Netzteil HmIP-BPS (oder HmIP-DS55)
+
+## Das Standard-Thermostat
+* HmIP-WTH
+* Dreh-Drückrad zur Bedienung
+
+## Das Standard-Thermostat mit FBH-Funktion
+* HmIP-WTH-2
+* Dreh-Drückrad zur Bedienung
+
+## Das Standard-Thermostat mit 220V-Schaltausgang
+* HmIP-BWTH
+* Dreh-Drückrad zur Bedienung
+
+## Das Standard-Thermostat mit 24V-Schaltausgang
+* HmIP-BWTH24
+* Dreh-Drückrad zur Bedienung
+
 
 # FAQ
 
