@@ -28,6 +28,7 @@ Es gibt mehrere Heizkörper-Thermostate ([ELV-Vergleichstabelle](https://files2.
 * Artikelbezeichnung  [HmIP-eTRV-B](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-basic.html)
 * vorgestellt 2019
 * Tasten zur Bedienung
+* kein Flüstermodus
 * Display ist **nicht beleuchtet**
 * können ohne Basis betrieben werden: "Push to pair"; die Wochenprogramme werden dann direkt eingestellt
 * baugleich (Display weicht ab) auch bei Lidl unter der Marke Silvercrest erhältlich
