@@ -10,7 +10,7 @@ Bei eq3 gibt es auch eine [schöne Übersicht](https://www.eq-3.de/downloads/dow
 # AccessPoint
 * Artikelbezeichnung [HMIP-HAP](https://www.homematic-ip.com/produkte/detail/home-control-access-point.html)
 * per LAN angebunden
-* dient als Reichweitenverlängerer ([Advanced Routing](https://www.homematic-ip.com/advanced-routing.html))
+* dient als Reichweitenverlängerer ([Advanced Routing](https://homematic-ip.com/de/geraete-vernetzen))
   * bei mehreren APs im Netz nutzen Geräte den am Besten erreichbaren _(ab Jan 22)_
 * max. 80 Geräte, als Router 40
 * Geräte-LED lässt sich dimmen
@@ -18,7 +18,7 @@ Bei eq3 gibt es auch eine [schöne Übersicht](https://www.eq-3.de/downloads/dow
 # AccessPoint WLAN
 * Artikelbezeichnung [HmIP-WLAN-HAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wlan-access-point.html)
 * Anbindung per WLAN
-* kann aktuell _(Jul 21)_ noch *kein* [Advanced Routing](https://www.homematic-ip.com/advanced-routing.html)
+* kann aktuell _(Jul 21)_ noch *kein* [Advanced Routing](https://homematic-ip.com/de/geraete-vernetzen)
 * max. 40 Geräte (zukünftig als Router 20)
 * Geräte-LED lässt sich *nicht* dimmen
 
