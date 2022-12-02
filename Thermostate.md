@@ -1,5 +1,5 @@
 # Heizkörperthermostate
-Es gibt mehrere Heizkörper-Thermostate ([ELV-Vergleichstabelle](https://files2.elv.com/public/15/1551/155105/Internet/vergleich_hmip_heizkoerperthermostate_evo.pdf)):
+Es gibt mehrere Heizkörper-Thermostate ([Vergleichstabelle](https://homematic-ip.com/sites/default/files/downloads/vergleich-hmip-heizkoerperthermostate.pdf)):
 
 ## Classic-Thermostat
 * spielt nur noch im Bestand eine Rolle, da es inkompatibel zu HmIP ist
