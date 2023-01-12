@@ -12,6 +12,7 @@ Es gibt mehrere Heizkörper-Thermostate ([Vergleichstabelle](https://homematic-i
 ## Standard-Thermostat, erste Version
 * Artikelbezeichnung HmIP-eTRV
 * wurde durch das HmIP-eTRV-2 ersetzt und ist nicht mehr erhältlich
+* aktuelle Revision ist nicht mehr mit der CCU2 kompatibel (blauer Karton), ab Ende 2022
 
 ## Standard-Thermostat, aktuelle Version
 * Artikelbezeichnung [HmIP-eTRV-2](https://www.homematic-ip.com/produkte/detail/heizkoerperthermostat.html)
@@ -25,13 +26,15 @@ Es gibt mehrere Heizkörper-Thermostate ([Vergleichstabelle](https://homematic-i
 * baugleich auch bei [wesmartify](https://www.wesmartify.de/marken/wesmartify) erhältlich
 
 ## Basic-Thermostat
-* Artikelbezeichnung  [HmIP-eTRV-B](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-basic.html)
+* Artikelbezeichnung  [HmIP-eTRV-B-2](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-basic.html)
 * vorgestellt 2019
 * Tasten zur Bedienung
 * kein Flüstermodus
 * Display ist **nicht beleuchtet**
 * können ohne Basis betrieben werden: "Push to pair"; die Wochenprogramme werden dann direkt eingestellt
 * baugleich (Display weicht ab) auch bei Lidl unter der Marke Silvercrest erhältlich
+* aktuelle Revision HmIP-eTRV-B-2 ist nicht mehr mit der CCU2 kompatibel, ab Ende 2022
+
 
 ## das Kompakte
 * Artikelbezeichnung [HmIP-eTRV-C-2](https://www.homematic-ip.com/produkte/detail/homematic-ip-heizkoerperthermostat-kompakt.html)
@@ -51,8 +54,9 @@ Es gibt mehrere Heizkörper-Thermostate ([Vergleichstabelle](https://homematic-i
 * nicht kompatibel mit dem Netzteil HmIP-BPS (oder HmIP-DS55)
 
 ## Das Standard-Thermostat
-* HmIP-WTH
+* HmIP-WTH-1
 * Dreh-Drückrad zur Bedienung
+* neue Revision seit Ende 2022
 
 ## Das Standard-Thermostat mit FBH-Funktion
 * HmIP-WTH-2
