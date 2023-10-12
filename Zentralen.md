@@ -18,8 +18,8 @@ Bei eq3 gibt es auch eine [schöne Übersicht](https://www.eq-3.de/downloads/dow
 # AccessPoint WLAN
 * Artikelbezeichnung [HmIP-WLAN-HAP](https://www.homematic-ip.com/produkte/detail/homematic-ip-wlan-access-point.html)
 * Anbindung per WLAN
-* kann aktuell _(Jul 21)_ noch *kein* [Advanced Routing](https://homematic-ip.com/de/geraete-vernetzen)
-* max. 40 Geräte (zukünftig als Router 20)
+* kann aktuell _(Nov 23)_ noch *kein* [Advanced Routing](https://homematic-ip.com/de/geraete-vernetzen)
+* max. 40 Geräte
 * Geräte-LED lässt sich *nicht* dimmen
 
 # Wired AccessPoint
