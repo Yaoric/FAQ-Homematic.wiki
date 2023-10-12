@@ -21,7 +21,6 @@ Es gibt mehrere Heizkörper-Thermostate ([Vergleichstabelle](https://homematic-i
 * **Flüstermodus**, daher besser geeignet für Schlafräume
 * beleuchtetes Display
 * **Metall-Überwurfmutter**
-* zwei Farbvarianten: _beiges_ Plastik (vermutlich ältere Version) und weiß (ähnlich dem Basic-Thermostat)
 * auch als Bausatz verfügbar
 * baugleich auch bei [wesmartify](https://www.wesmartify.de/marken/wesmartify) erhältlich
 
@@ -42,6 +41,15 @@ Es gibt mehrere Heizkörper-Thermostate ([Vergleichstabelle](https://homematic-i
 * ohne Bedieneinheit
 * die Version 2 hat eine verlängerte Batterielaufzeit von 5 Jahren (Version 1 ~3 Jahre)
 * **Flüstermodus**, daher besser geeignet für Schlafräume
+
+## Kompakt Plus
+* Artikelbezeichnung [HmIP-eTRV-CL](https://homematic-ip.com/de/produkt/heizkoerperthermostat-kompakt-plus)
+* vorgestellt 2023
+* lange Batterielebensdauer von *7a*
+* beleuchtetes Display
+* wie das Basic-Thermostat ist ein Heizprofil am Gerät programmierbar
+* Bediensperre mit PIN am Gerät
+
 
 # Wandthermostate
 
