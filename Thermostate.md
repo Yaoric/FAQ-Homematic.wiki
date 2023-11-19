@@ -31,7 +31,7 @@ Es gibt mehrere Heizkörper-Thermostate ([Vergleichstabelle](https://homematic-i
 * kein Flüstermodus
 * Display ist **nicht beleuchtet**
 * können ohne Basis betrieben werden: "Push to pair"; die Wochenprogramme werden dann direkt eingestellt
-* ~baugleich (Display weicht ab) auch bei Lidl unter der Marke Silvercrest erhältlich+
+* ~baugleich (Display weicht ab) auch bei Lidl unter der Marke Silvercrest erhältlich~
 * aktuelle Revision HmIP-eTRV-B-2 ist nicht mehr mit der CCU2 kompatibel, ab Ende 2022
 
 
