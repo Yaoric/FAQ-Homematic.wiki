@@ -4,6 +4,7 @@
   - eine Inbetriebnahme, zwei Reichweitentests, ein einmaliges Anlernen in einer Gruppe
   - Störanteil anderer Funksender nicht höher als 15s am Tag
   - Umgebungstemperatur 5°C - 30°C
+* sie sollten **ausschließlich zur Rauchmeldung** benutzt werden - für anderweitige Alarmierungen bietet Homematic IP verschiedene Sirenen oder den MP3-Kombisignalgeber an
 * enthält eine **LED-Notbeleuchtung**
 * Anbindung an das Smarthome
   - Rollos öffnen
